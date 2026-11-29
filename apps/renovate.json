@@ -40,6 +40,6 @@
       "minimumReleaseAge": "0 days",
       "labels": ["renovate", "authentik-review"],
       "description": "Auth-critical — surface every update immediately, no cooldown delay, for manual review"
-    },
+    }
   ]
 }
