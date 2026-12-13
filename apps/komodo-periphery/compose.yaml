@@ -1,6 +1,6 @@
 services:
   periphery:
-    image: "ghcr.io/moghtech/komodo-periphery:2.3.4"
+    image: "ghcr.io/moghtech/komodo-periphery:2.4.0"
     container_name: "komodo-periphery"
     restart: "unless-stopped"
     env_file:
@@ -10,6 +10,7 @@ services:
       - "/var/run/docker.sock:/var/run/docker.sock"
       - "/proc:/proc"
       - "/etc/komodo:/etc/komodo"
+      - "/etc/komodo/keys:/config/keys"
     security_opt:
       - "no-new-privileges:true"
     networks:
